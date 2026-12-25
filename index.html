@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Учебный киберполигон</title>
+<link rel="stylesheet" href="/style.css">
+<!-- FLAG{html_comment_master} -->
+<script src="/app.js"></script>
+</head>
+<body>
+<main>
+  <h1>Добро пожаловать на учебный киберполигон</h1>
+  <p>Это намеренно уязвимый сайт для обучения. Все задачи — на странице <a href="/tasks">/tasks</a>.</p>
+
+  <form action="/search" method="get">
+    <input name="q" placeholder="Поиск...">
+    <button>Найти</button>
+  </form>
+
+  <input type="hidden" name="secret" value="FLAG{hidden_input}">
+
+  <h2>Разделы полигона</h2>
+  <nav>
+    <ul>
+      <li><a href="/tasks">📋 Список задач и отправка флагов</a></li>
+      <li><a href="/login">🔐 Логин (SQLi)</a></li>
+      <li><a href="/admin">🛠 Admin (Cookie)</a></li>
+      <li><a href="/user?id=1">👤 IDOR</a></li>
+      <li><a href="/search?q=test">🔎 Поиск (XSS)</a></li>
+      <li><a href="/dom?name=test">🧩 DOM XSS</a></li>
+      <li><a href="/jwt">🎫 JWT</a></li>
+      <li><a href="/products?id=1">📦 Товары (SQL UNION)</a></li>
+      <li><a href="/debug">🐞 Debug</a></li>
+    </ul>
+  </nav>
+</main>
+</body>
+</html>
