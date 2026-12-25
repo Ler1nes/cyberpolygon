@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Киберполигон — загрузка…</title>
+</head>
+<body>
+<script>
+(function () {
+  var path = location.pathname;
+  var marker = '/cyberpolygon/';
+  var idx = path.indexOf(marker);
+  var base = idx !== -1 ? path.slice(0, idx + marker.length) : '/';
+  var target = path.slice(base.length) + location.search + location.hash;
+  location.replace(base + '?__spa=' + encodeURIComponent(target));
+})();
+</script>
+</body>
+</html>
